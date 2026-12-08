@@ -1,0 +1,37 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.cabecalho {
+    font-size: 30px;
+    background-color: #39b361;
+    padding: 15px;
+}
+
+h1 {
+    font-size: 25px;
+    margin: 15px;
+}
+
+.selecao-tempo {
+    height: 250px;
+    background-color: rgb(118, 117, 117, 0.50);
+    margin: 30px;
+    border-radius: 10px;
+    
+}
+
+.secao-resultado {
+    background-color: rgb(118, 117, 117, 0.5);
+    margin: 30px;
+    height: 250px;
+
+}
+
+.rodape {
+    background-color:  #39b361;
+}

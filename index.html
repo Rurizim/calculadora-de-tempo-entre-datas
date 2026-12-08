@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculo de tempo</title>
+    <!--inclusão de css-->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <header class="cabecalho">Calculadora de tempo</header>
+
+    <main>
+        <h1>Digite as informações para obter as horas e dias que se passaram</h1>
+        <!--janela para digitar a data inicio-->
+        <section class="selecao-tempo">
+            <h2>Digite a data de início</h2>
+            <div>
+               <input
+               id="data-inicial"
+               type="datetime-local"
+               required
+               >
+            </div>
+        </section>
+
+        <!--janela para digitar a data final-->
+        <section class="selecao-tempo">
+            <h2>Digite a data final</h2>
+            <div>
+                <input
+                id="data-final"
+                type="datetime-local"
+                required
+                >
+            </div>
+        </section>
+
+        <!--botão para calcular-->
+        <button type="button"  id="resultado-tempo">
+            calcular resultado
+        </button>
+
+        <!--janela para o resultado em dias e horas-->
+        <section class="secao-resultado">
+            <h2>Resultado</h2>
+            <div id="resultado">
+                
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">acabô</footer>
+    
+    <script src="interacao.js"></script>
+</body>
+</html>
