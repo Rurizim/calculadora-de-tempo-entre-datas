@@ -36,7 +36,7 @@ botaoCalcular.addEventListener('click', function() {
     const horasRestantes = horas % 24;
 
     resultado.innerHTML = `<h3> Formato em dias e horas: </h3>
-                            <p>  ${dias} dia(s)     ${horasRestantes} hora(S)    </p>
+                           <p>  ${dias} dia(s)     ${horasRestantes} hora(s)  </p>
 
                            <h3> Formato em horas e minutos: </h3>
                             <p>  ${horas} hora(s)    ${minutosRestantes} minutos(s) </p>`
