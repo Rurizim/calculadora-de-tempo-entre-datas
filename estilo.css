@@ -32,8 +32,9 @@ h1 {
     display: flex;
     justify-content: center; /*centraliza horizontalmente*/
     align-items: center; /*centraliza verticalmente*/
-    margin-top: 12px;
+    margin: 20px;
     min-height: 50px;
+
 }
 
 /*parte do tema seleção*/
